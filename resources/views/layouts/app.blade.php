@@ -364,6 +364,7 @@
             <a href="{{ route('home') }}" class="brand-logo">
                 <span class="fresh">Fresh</span><span class="food">Food</span><span class="tastic">Tastic</span>
             </a>
+            </a>
 
             <div style="display: flex; align-items: center; gap: 2.5rem;">
                 <ul class="nav-links" style="display: flex; gap: 2rem; list-style: none;">
