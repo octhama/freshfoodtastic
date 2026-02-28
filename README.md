@@ -2,8 +2,6 @@
 
 **FreshFoodTastic** est une plateforme e-commerce moderne, responsive et éco-responsable, conçue pour connecter les producteurs locaux et artisans avec des consommateurs soucieux de la qualité. Développée avec **Laravel 12**, l'application offre une expérience utilisateur fluide, axée sur l'ergonomie, l'accessibilité et l'internationalisation.
 
-![FreshFoodTastic Banner](public/images/products/homecake.jpeg) *Note: Image représentative*
-
 ## 🚀 Fonctionnalités Clés
 
 ### 🛒 Expérience E-Commerce
